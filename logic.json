@@ -1,0 +1,329 @@
+{
+  "A": {
+    "type": "question",
+    "text": "Do you process personal data in your research project?",
+    "answers": {
+      "yes": {
+        "next": "B"
+      },
+      "no": {
+        "finish": "GDPR not applicable"
+      }
+    }
+  },
+  "B": {
+    "type": "question",
+    "text": "Have you clearly described the purpose for which you process personal data?",
+    "answers": {
+      "yes": {
+        "next": "C"
+      },
+      "no": {
+        "finish": "Processing of personal data is not allowed."
+      }
+    }
+  },
+  "C": {
+    "type": "question",
+    "text": "Is it necessary to process all these personal data in the context of the research project and is there a clear retention period?",
+    "answers": {
+      "yes": {
+        "next": "D"
+      },
+      "no": {
+        "finish": "Processing of personal data is not allowed."
+      }
+    }
+  },
+  "D": {
+    "type": "question",
+    "text": "Is personal data used for further processing?",
+    "answers": {
+      "yes": {
+        "message": "Go to Further Processing",
+        "next": "further_processing_q1"
+      },
+      "no": {
+        "next": "E"
+      }
+    }
+  },
+  "E": {
+    "type": "question",
+    "text": "Is the processing operation based on consent of the data subject ? Do you meet the conditions the GDPR sets for consent?",
+    "answers": {
+      "yes": {
+        "next": "G"
+      },
+      "no": {
+        "next": "F"
+      }
+    }
+  },
+  "F": {
+    "type": "question",
+    "text": "Can you base the processing operation on another legal basis?",
+    "answers": {
+      "yes": {
+        "next": "G"
+      },
+      "no":{
+        "finish": "Processing of personal data is not allowed."
+      }
+    }
+  },
+  "G": {
+    "type": "question",
+    "text": "Do you collect and/or process special categories of personal data and/or personal data relating to criminal convictions and offences?",
+    "answers": {
+      "yes": {
+        "message":  "Go to Special categories of and/or criminal personal data",
+        "next": "special_categories_q1"
+      },
+      "no": {
+        "next": "H"
+      }
+    }
+  },
+  "H": {
+    "type": "question",
+    "text": "Have the data subjects been clearly and specifically informed about the processing of their personal data for the research project in accordance with the requirements of the GDPR?",
+    "answers": {
+       "yes": {
+         "next": "I"
+       },
+      "no": {
+        "message": "Go to Informing Data Subjects",
+        "next": "informing_q1"
+      }
+    }
+  },
+  "I": {
+    "type": "question",
+    "text": "Do you provide personal data to third parties in the context of the research or do you engage third parties who process personal data on your behalf (or on behalf of the UM)?",
+    "answers": {
+      "yes": {
+        "message": "Go to Providing personal data to third parties and engaging processors",
+        "next": "providing_third_parties_q1"
+      },
+      "no": {
+        "next": "J"
+      }
+    }
+  },
+  "J": {
+    "type": "conclusion",
+    "answers": {
+      "finish": "Processing personal data in connection with this research project is in principle allowed. Complete the GDPR section of the DMP tool. Please note: The GDPR has various other obligations relating to processing personal data. Given the scope of this document, not all of these obligations are covered here. Some examples of these obligations are obligations with regard to the security of personal data, data breaches and carrying out a DPIA. The pre-DPIA helps you to assess whether a DPIA is necessary. Furthermore, the data subjects have various rights under the GDPR.."
+    }
+  },
+  "further_processing_q1": {
+    "type": "question",
+    "text": "Is the data provided by an external party?",
+    "answers": {
+      "yes": {
+        "message": "An agreement may be required. Contact your PCP or the DPO",
+        "next": "further_processing_q2"
+      },
+      "no": {
+        "next": "further_processing_q2"
+      }
+    }
+  },
+  "further_processing_q2": {
+    "type": "question",
+    "text": "Is the primary processing operation based on consent?",
+    "answers": {
+      "yes": {
+        "finish": "Further processing is in principle not permitted, unless the data subjected specifically consented to this. Contact your PCP or the DPO."
+      },
+      "no": {
+        "next": "further_processing_q3"
+      }
+    }
+  },
+  "further_processing_q3": {
+    "type": "question",
+    "text": "Did the data subject give his/her consent or is it legally obliged to process the personal data in the context of this research project?",
+    "answers": {
+      "yes":{
+        "next": "E"
+      },
+      "no": {
+        "next": "further_processing_q4"
+      }
+    }
+  },
+ "further_processing_q4": {
+    "type": "question",
+    "text": "Is the further processing of personal data compatible with the original purposes for which the personal data was primarily collected? Please note: if you want to further process the personal data for scientific research, you can answer this question with 'yes'",
+    "answers": {
+      "yes": {
+        "next": "further_processing_q5"
+      },
+      "no": {
+        "finish": "Further processing is not allowed. The main rule for (primary) processing of personal data applies; a legal basis is required.",
+        "next": "F"
+      }
+    }
+  },
+  "further_processing_q5": {
+    "type": "question",
+    "text": "Did you take appropriate safeguards to protect the privacy of data subjects, such as (but not exclusively) data minimization and/or pseudonymization of personal data? ",
+    "answers": {
+      "yes": {
+        "next": "G"
+      },
+      "no": {
+        "message": "You must take appropriate safeguards to protect the privacy of data subjects. Some examples of said safeguards are: Appropriate safeguards to protect the privacy of data subjects\nExamples of appropriate safeguards are:\n• Encrypting personal data;\n• Pseudonymizing – or even anonymizing – personal data;\n• Measures regarding access to and confidentiality of personal data;\n• Measures regarding the presentation of the results of the research project;\n• Measures to process as little personal data as possible; do not process more personal data than strictly necessary for the purposes of processing (data minimization)."
+      }
+    }
+},
+  "special_categories_q1":{
+  "type": "question",
+    "text": "Is it possible – without unreasonable effort – to ask the data subject for consent for processing his/her special categories of personal data and/or personal data relating to criminal convictions and offences (criminal personal data)?",
+    "answers": {
+      "yes": {
+        "next": "special_categories_q2"
+      },
+      "no": {
+        "next": "special_categories_q3"
+      }
+    }
+},
+  "special_categories_q2":{
+  "type": "question",
+    "text": "Have you asked the data subject for consent for processing of his/her special categories of personal data or criminal personal data? See explanation under 2E for the requirements of consent.",
+    "answers": {
+      "yes": {
+        "next": "H"
+      },
+      "no": {
+        "finish": "Processing of special categories of and/or criminal personal data is not allowed."
+      }
+    }
+},
+  "special_categories_q3":{
+  "type": "question",
+    "text": "Is the processing of special categories of and/or criminal personal data necessary for the scientific research project?",
+    "answers": {
+      "yes": {
+        "next": "special_categories_q4"
+      },
+      "no": {
+        "finish": "Processing of special categories of and/or criminal personal data is not allowed."
+      }
+    }
+},
+  "special_categories_q4":{
+  "type": "question",
+    "text": "Does the research project serve a public interest?",
+    "answers": {
+      "yes": {
+        "next": "special_categories_q5"
+      },
+      "no": {
+        "finish": "Processing of special categories of and/or criminal personal data is not allowed."
+      }
+    }
+},
+  "special_categories_q5":{
+  "type": "question",
+    "text": "Have you taken appropriate safeguards to protect the privacy of data subjects, such as (but not limited to) data minimization and/or pseudonymization of personal data? ",
+    "answers": {
+      "yes": {
+        "next": "H"
+      },
+      "no": {
+        "finish": "Processing of special categories of and/or criminal personal data is not allowed."
+      }
+    }
+},
+  "informing_q1": {
+    "type": "question",
+    "text": "Is one of the following situations applicable? \n1.Informing specific data subjects is impossible;\n2.Informing specific data subjects takes an unreasonable amount of effort, for example because of the amount of data subjects and the nature of the personal data. If in doubt, contact your IM;\n3.It is likely that informing specific data subjects will make it impossible or seriously jeopardize the achievement of the purposes of the research project.",
+    "answers": {
+      "yes": {
+        "next": "informing_q3"
+      },
+      "no": {
+        "next": "informing_q2"
+      }
+    }
+},
+  "informing_q2": {
+    "type": "question",
+    "text": "Have you clearly and specifically informed the data subjects about the processing of their personal data in the context of the research project in accordance with the requirements of the GDPR? Ask your IM for more information - What information should I include in a privacy statement or provide in another way to persons whose personal data I will process?",
+    "answers": {
+      "yes": {
+        "next": "I"
+      },
+      "no": {
+        "finish": "The requirements of the GDPR are not met. The processing operation is not allowed."
+      }
+    }
+},
+  "informing_q3": {
+    "type": "question",
+    "text": "Have you informed the data subjects in general about the processing of their personal data?\n- For example with a general privacy statement on a website.",
+    "answers": {
+      "yes": {
+        "next": "informing_q4"
+      },
+      "no": {
+        "finish": "The requirements of the GDPR are not met. The processing operation is not allowed."
+      }
+    }
+},
+  "informing_q4": {
+    "type": "question",
+    "text": "Have you taken appropriate safeguards to protect the privacy of data subjects, such as data minimization and/or pseudonymization of personal data? ",
+    "answers": {
+      "yes": {
+        "next": "I"
+      },
+      "no": {
+        "finish": "You must take appropriate safeguards to protect the privacy of data subjects. Some examples of said safeguards are: Appropriate safeguards to protect the privacy of data subjects\nExamples of appropriate safeguards are:\n• Encrypting personal data;\n• Pseudonymizing – or even anonymizing – personal data;\n• Measures regarding access to and confidentiality of personal data;\n• Measures regarding the presentation of the results of the research project;\n• Measures to process as little personal data as possible; do not process more personal data than strictly necessary for the purposes of processing (data minimization)."
+      }
+    }
+},
+  "providing_third_parties_q1": {
+    "type": "question",
+    "text": "Do you provide personal data to third parties in the context of the research project? ",
+    "answers": {
+      "yes": {
+        "next": "providing_third_parties_q2"
+      },
+      "no": {
+        "next": "providing_third_parties_q3"
+    }
+  }
+},
+"providing_third_parties_q2": {
+    "type": "question",
+    "text": "Have the GDPR requirements for processing personal data been met for this transfer of personal data to third parties? Such as:\n- There is a clearly defined purpose. See 2 B:\n- There is a legal basis for processing. See 2 E a",
+    "answers": {
+      "yes": {
+        "message": "An agreement may be required to lay down some rules regarding the transfer and processing. Contact your IM and/or DPO.",
+        "next": "J"
+      },
+      "no": {
+        "finish": "Providing personal data to third parties is not allowed."
+    }
+  }
+},
+"providing_third_parties_q3": {
+    "type": "question",
+    "text": "Do you engage third parties who process personal data for you/the UM in te context of the research project (processors)?",
+    "answers": {
+      "yes": {
+        "message": "An agreement may be required to lay down some rules regarding the transfer and processing. Contact your IM and/or DPO.",
+        "next": "J"
+      },
+      "no": {
+        "next": "J"
+      }
+    }
+  }
+}
+
