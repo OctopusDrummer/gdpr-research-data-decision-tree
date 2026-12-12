@@ -5,7 +5,7 @@
 
 **VERSION 1.0**
 
-This version is based on Version 1.2 from the University of Twente.
+This version is based on Version 1.2 from the University of Twente. The PDF of the guide can be found here: https://tinyurl.com/4n8hnu2e
 
 
 ### DISCLAIMER:
